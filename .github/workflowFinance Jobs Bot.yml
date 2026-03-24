@@ -12,5 +12,5 @@ jobs:
       - name: Send Telegram Message
         run: |
           curl -s -X POST https://api.telegram.org/bot${{ secrets.8645959306:AAEvyz5gyqF4AMFAujpMBqr7pm7w-TwsweI }}/sendMessage \
-          -d chat_id=${{ secrets. 804500905}} \
+          -d chat_id=${{ secrets.804500905 }} \
           -d text="Finance jobs bot connected. Jobs will arrive daily at 6AM."
